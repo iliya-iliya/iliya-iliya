@@ -38,9 +38,9 @@ I am a passionate developer dedicated to building efficient, clean, and scalable
 
 ### 📂 Featured Projects
 
-* **[MathMaster]([https://github.com/iliya-iliya/MathMaster](https://github.com/iliya-iliya/iliya-iliya/blob/main/MathMaster))** - A high-performance mathematical engine powered by SymPy with a modern CustomTkinter interface.
-* **[AI Subtitle Tool](https://github.com/iliya-iliya/AI-Subtitle)** - An intelligent automation tool for seamless video subtitling.
-* **[FKM](https://github.com/iliya-iliya/FKM)** - A streamlined media management and frame-key system.
+* **[MathMaster](https://github.com/iliya-iliya/iliya-iliya/blob/main/MathMaster)** - A high-performance mathematical engine powered by SymPy with a modern CustomTkinter interface.
+* **[AI Subtitle Tool](https://github.com/iliya-iliya/AI-Subtitle)** - An intelligent automation tool for seamless video subtitling.(i am working on it.)
+* **[FKM](https://github.com/iliya-iliya/FKM)** - A streamlined media management and frame-key system.(i am making it.)
 
 ---
 
