@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Iliya Eskandari
 
-<!--
-**iliya-iliya/iliya-iliya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Software Engineer | Python Specialist | Aspiring Technical Instructor
 
-Here are some ideas to get you started:
+I am a passionate developer dedicated to building efficient, clean, and scalable software. My focus lies in Python development, algorithmic logic, and creating tools that simplify complex tasks. I don't just write code; I build solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Toolbox
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-2391F0?style=flat&logo=c-sharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| **Frameworks** | `CustomTkinter` `Kivy` `SymPy` `PyGame` |
+| **Specialties** | Software Architecture, OOP, Algorithmic Problem Solving, Automation |
+
+---
+
+### 📂 Featured Projects
+
+* **[MathMaster](https://github.com/iliya-iliya/MathMaster)** - A high-performance mathematical engine powered by SymPy with a modern CustomTkinter interface.
+* **[AI Subtitle Tool](https://github.com/iliya-iliya/AI-Subtitle)** - An intelligent automation tool for seamless video subtitling.
+* **[FKM](https://github.com/iliya-iliya/FKM)** - A streamlined media management and frame-key system.
+
+---
+
+### 📈 My Mission
+My goal is to bridge the gap between complex coding theories and practical, real-world applications. I am actively preparing to share my knowledge as a technical instructor, empowering the next generation of developers through project-based learning.
+
+### 📫 Connect with me:
+* **Email:** [IliyaEskandari.CODING@proton.me](mailto:IliyaEskandari.CODING@proton.me)
+* **Learning Path:** Cybersecurity & Advanced Software Patterns
+
+---
+<p align="center">
+  <i>"Clean code is not just a habit, it's a mindset."</i>
+</p>
